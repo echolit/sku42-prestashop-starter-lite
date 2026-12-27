@@ -41,6 +41,7 @@ Make a backup first. **Import three products, look at them in the shop, then imp
 4. **Delete all … before import: No.** The docs' default for this option is off, so keep it off. Force all ID numbers: **No** (the docs' default is also off).
 5. **Next step**. The columns are already matched in the right order. In step 2 you can set the number of rows to skip at the top of the file; use 1 for the header row. Look at the preview, then **Import**.
 6. If there is `prestashop-variants.csv`, repeat with **Combinations**, also with the reference as key. Always import both files, one right after the other: importing products again sets the stock of products with sizes to 0 until the second file is in.
+7. **Update the search index.** Products imported this way are not searchable until the index is updated. Go to **Configure > Shop Parameters > Search**, section **Indexing**, and click **Add missing products to the index**. Then search the shop for one of the new products. If it does not show, click the button again and check once more.
 
 Set **Send notification email** to No, or the import may complain that an email could not be sent.
 

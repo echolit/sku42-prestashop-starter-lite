@@ -1,7 +1,7 @@
 {
   "name": "sku42-prestashop-starter-lite",
   "displayName": "sku42 PrestaShop Starter Lite",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Open your first PrestaShop shop with Claude: choose hosting, install, set up taxes, delivery, payment, emails and legal pages, and import products from a spreadsheet. Made by sku42 (sku42.com), which helps e-commerce sellers run their business.",
   "author": {
     "name": "sku42",
