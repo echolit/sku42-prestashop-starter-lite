@@ -11,7 +11,7 @@ Skills for Claude that help a seller open a first PrestaShop 9 shop: choose host
 
 **Install:** in Claude, open Customize, then Plugins, then add the plugin. Then say: "Help me open a PrestaShop shop."
 
-**What it runs, sends and fetches:** the only program is `prestashop-products/scripts/make_import.py`. It runs where Claude runs its commands, uses only the Python standard library, and reads and writes CSV files in the folder you give it. It sends nothing and fetches nothing. The hosting list has links that open in your browser only when you click them. The plugin has no connection to sku42 or any other service, and it never asks you to put passwords or keys in the chat.
+**What it runs, sends and fetches:** nothing. The plugin contains only instructions for Claude and two CSV header templates. It runs no programs, sends nothing and fetches nothing. The hosting list has links that open in your browser only when you click them. The plugin has no connection to sku42 or any other service, and it never asks for passwords or keys.
 
 **Notes:** checked with PrestaShop 9.2.2. Prices of hosts and payment providers are not listed because they change; compare them on each provider's own page. Tax and legal points are for you to confirm with your accountant or a lawyer.
 

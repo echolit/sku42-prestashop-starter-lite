@@ -17,19 +17,17 @@ Add up to about ten by hand: **Catalog > Products > Add new product**. Fill in n
 
 ## Many products: spreadsheet
 
-`scripts/` is inside this skill's own folder, not the person's. Call the script by its full path.
+Write the import files by hand from the templates in `references/`. Do not run any program for this. The first line of each template is the column order that PrestaShop's importer expects, separated by semicolons:
+
+- `references/products-import-header.csv`: products, one row per product, using the same column order.
+- `references/variants-import-header.csv`: sizes and colours (combinations), only if there are variants.
 
 1. Get the list. Ask for the file they have; do not make them retype it.
-2. Run `python3 scripts/make_import.py template` for the columns, and map their columns to them. Show the mapping and the first three rows before going on. Never guess a missing price, barcode or tax rule: leave it out and list it.
+2. Map their columns to the template columns. Show the mapping and the first three rows before going on. Never guess a missing price, barcode or tax rule: leave it out and list it.
 3. Prices are **without tax**. If the list has prices with tax, ask for the rate and calculate, and show one example.
 4. The tax rule number is the ID shown in **International > Taxes > Tax Rules**.
-5. Build:
-   ```bash
-   python3 scripts/make_import.py build products.csv --out import
-   ```
-   It stops and names the line of each problem: repeated codes, broken barcodes, unclear prices, missing categories, wrong variants. Fix with the person, not for them.
-
-   No way to run Python? Do the same checks by reading the file, and write the files in the column order given in the script.
+5. Check the file yourself before the person imports it: every product has a unique reference, a name, a category, a price and a tax rule ID; the separator is `;` everywhere; no row is cut short; any text with a `;` is in quotes. Fix with the person, not for them.
+6. Save the files as `prestashop-products.csv`, and `prestashop-variants.csv` if there are variants.
 
 ### Import it
 
